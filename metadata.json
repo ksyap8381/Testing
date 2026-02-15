@@ -1,0 +1,7 @@
+{
+  "name": "Testing",
+  "description": "A high-performance personal portfolio for freelance software developers featuring an AI-powered assistant, project showcase, and a structured service overview.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
